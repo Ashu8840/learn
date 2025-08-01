@@ -1,0 +1,2385 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Science Q&A</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f2f5;
+        margin: 0;
+        padding: 20px;
+      }
+      h1 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 30px;
+      }
+      .category {
+        margin-bottom: 40px;
+      }
+      .category h2 {
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+      }
+      .card {
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        margin: 10px 0;
+        padding: 15px;
+        transition: transform 0.2s;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+      }
+      .question {
+        font-weight: bold;
+        color: #2c3e50;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        background: #ecf0f1;
+        border-radius: 5px;
+      }
+      .answer {
+        display: none;
+        padding: 15px;
+        border-top: 1px solid #ddd;
+        color: #34495e;
+        line-height: 1.6;
+      }
+      .answer.show {
+        display: block;
+      }
+      .toggle-btn {
+        background: #3498db;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      .toggle-btn:hover {
+        background: #2980b9;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Computer Science Q&A</h1>
+
+    <!-- Data Structures and Algorithms -->
+    <div class="category">
+      <h2>Data Structures and Algorithms</h2>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is the difference between Array and LinkedList?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Array: Fixed-size, contiguous memory, random access (O(1)),
+          insertion/deletion slow (O(n)). LinkedList: Dynamic size,
+          non-contiguous memory, sequential access (O(n)), insertion/deletion
+          fast (O(1)).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Reverse a string or array.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Use two pointers (start, end) to swap characters/elements until
+          pointers meet. Time: O(n), Space: O(1) for array, O(n) for string if
+          immutable.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Check if a string is a palindrome.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Compare characters from start and end moving inward, ignoring
+          non-alphanumeric. Time: O(n), Space: O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Find the missing number in an array.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          For array of 1 to n, use sum formula (n*(n+1)/2) and subtract array
+          sum. Time: O(n), Space: O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Find duplicate elements in an array.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Use hash set to track seen elements or modify array as hash table (if
+          elements 1 to n). Time: O(n), Space: O(n) or O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Implement stack using arrays or linked list.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Array: Use fixed/dynamic array with top pointer. LinkedList: Use
+          nodes, push/pop at head. Time: O(1) for push/pop, Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Convert infix to postfix expression.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Use stack for operators, output operands directly, pop operators based
+          on precedence. Time: O(n), Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Evaluate postfix expression.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Use stack, push operands, pop two for operator, compute, push result.
+          Time: O(n), Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Implement queue using two stacks.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          One stack for enqueue, transfer to second for dequeue. Time: O(1)
+          enqueue, O(n) dequeue amortized, Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Circular Queue implementation.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Use array with front/rear pointers, wrap around using modulo. Time:
+          O(1) for operations, Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Find the middle element of a linked list.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Use fast and slow pointers; fast moves twice as fast, slow reaches
+          middle. Time: O(n), Space: O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Detect a loop in a linked list.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Floyd’s cycle detection: fast and slow pointers meet if loop exists.
+          Time: O(n), Space: O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Reverse a linked list.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Iterate, change next pointers to reverse links. Time: O(n), Space:
+          O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Merge two sorted linked lists.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Compare nodes, link smaller, advance pointer. Time: O(n+m), Space:
+          O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Check for balanced parentheses in an expression.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Use stack, push opening, pop matching closing, check if empty. Time:
+          O(n), Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Implement binary search.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Divide sorted array, compare mid element, recurse on half. Time: O(log
+          n), Space: O(1) iterative.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Bubble, Selection, Insertion, Merge, Quick sort.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Bubble: Swap adjacent (O(n²)). Selection: Find min (O(n²)). Insertion:
+          Build sorted (O(n²)). Merge: Divide, merge (O(n log n)). Quick: Pivot,
+          partition (O(n log n) avg).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Find kth smallest/largest element.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Use QuickSelect or min/max heap. Time: O(n) avg QuickSelect, O(n log
+          k) heap, Space: O(1) or O(k).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Count inversions in array.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Use modified merge sort, count swaps during merge. Time: O(n log n),
+          Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Maximum subarray sum (Kadane’s algorithm).<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Track max sum ending at each index, update global max. Time: O(n),
+          Space: O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Binary Tree traversals: Inorder, Preorder, Postorder.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Inorder: Left-Root-Right. Preorder: Root-Left-Right. Postorder:
+          Left-Right-Root. Time: O(n), Space: O(h).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Height of a binary tree.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Recursively compute max height of left/right subtrees + 1. Time: O(n),
+          Space: O(h).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Check if binary tree is balanced.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Check height difference of subtrees ≤ 1 recursively. Time: O(n),
+          Space: O(h).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Lowest Common Ancestor in binary tree.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Recurse, return node if found in left/right, or common parent. Time:
+          O(n), Space: O(h).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Check if two trees are identical.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Recursively compare nodes and structure. Time: O(n), Space: O(h).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Construct a binary tree from inorder and preorder.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Use preorder for root, inorder for left/right subtrees, recurse. Time:
+          O(n), Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          BFS and DFS traversal.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          BFS: Level-order using queue (O(n), O(w)). DFS: Recursive
+          preorder/inorder/postorder (O(n), O(h)).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Detect cycle in graph.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          DFS with visited set or parent tracking (undirected). Time: O(V+E),
+          Space: O(V).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Topological sorting.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          DFS or Kahn’s algorithm (indegree). Time: O(V+E), Space: O(V).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Dijkstra’s algorithm.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Shortest path using priority queue, non-negative weights. Time:
+          O((V+E) log V), Space: O(V).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Bellman-Ford algorithm.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Shortest path, handles negative weights, detects cycles. Time: O(VE),
+          Space: O(V).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Floyd Warshall algorithm.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          All-pairs shortest path using DP. Time: O(V³), Space: O(V²).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Prim’s and Kruskal’s algorithm.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Prim’s: MST using priority queue (O(E log V)). Kruskal’s: MST by
+          sorting edges, union-find (O(E log E)).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          N-Queens problem.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Backtracking, place queens ensuring no attacks. Time: O(n!), Space:
+          O(n²).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Sudoku solver.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Backtracking, try digits 1-9, check validity. Time: O(9^(n²)), Space:
+          O(n²).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Rat in a Maze.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Backtracking, explore paths, mark visited. Time: O(2^(n²)), Space:
+          O(n²).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Longest Common Subsequence.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          DP table, compare characters, build sequence. Time: O(mn), Space:
+          O(mn).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Longest Palindromic Substring.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Expand around center or DP. Time: O(n²), Space: O(1) or O(n²).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Coin Change problem.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          DP, minimum coins for amount. Time: O(n*amount), Space: O(amount).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          0/1 Knapsack problem.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          DP, maximize value within weight. Time: O(n*W), Space: O(n*W).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Count paths in matrix.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          DP or recursion, count valid paths. Time: O(mn), Space: O(mn).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Matrix rotation.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Transpose, then reverse rows for 90° rotation. Time: O(n²), Space:
+          O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Sliding Window Maximum.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Use deque to track max in window. Time: O(n), Space: O(k).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Trapping Rain Water.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Two pointers or arrays for left/right max. Time: O(n), Space: O(1) or
+          O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Largest rectangle in histogram.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Use stack to track increasing heights, compute areas. Time: O(n),
+          Space: O(n).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          LRU Cache Implementation.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Use doubly linked list and hash map. Time: O(1) for get/put, Space:
+          O(capacity).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Trie Implementation.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Tree with nodes for characters, mark word ends. Time: O(m) per
+          operation, Space: O(ALPHABET_SIZE*m).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Heap sort and Heap implementation.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Build max heap, extract max repeatedly. Time: O(n log n), Space: O(1).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Count frequency of characters using hash.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Use hash map to count occurrences. Time: O(n), Space: O(k).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Time and Space Complexity of major sorting algorithms.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Bubble/Selection/Insertion: O(n²) time, O(1) space. Merge: O(n log n)
+          time, O(n) space. Quick: O(n log n) avg, O(log n) space.
+        </div>
+      </div>
+    </div>
+
+    <!-- Operating Systems -->
+    <div class="category">
+      <h2>Operating Systems</h2>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a process? How is it different from a thread?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Process: Independent program with own memory. Thread: Lightweight unit
+          within process, shares memory. Processes are isolated; threads share
+          resources.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are the different process states?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">New, Ready, Running, Waiting, Terminated.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is context switching?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Switching CPU from one process/thread to another, saving/restoring
+          state.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is scheduling? Explain FCFS, SJF, Round Robin, Priority
+          scheduling.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Scheduling: Deciding process execution order. FCFS: First come, first
+          served. SJF: Shortest job first. Round Robin: Time slices. Priority:
+          Higher priority first.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a deadlock? Conditions to occur?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Deadlock: Processes stuck, each waiting for resources held by others.
+          Conditions: Mutual exclusion, hold and wait, no preemption, circular
+          wait.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          How can you prevent deadlocks?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Avoid one of deadlock conditions: resource ordering, preemption, or
+          avoid hold and wait.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Banker's Algorithm.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Deadlock avoidance: Check safe state by simulating resource
+          allocation. Time: O(mn²).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is mutual exclusion?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Ensuring only one process accesses critical section at a time.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is starvation?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Process indefinitely delayed due to low priority or resource
+          allocation.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are semaphores? How are they used?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Synchronization tool with counter, supports wait/signal. Binary
+          semaphore for mutual exclusion, counting for resource management.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain critical section problem.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Ensuring only one process executes critical section, using locks or
+          semaphores.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain race condition.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Multiple processes/threads access shared resource concurrently,
+          causing inconsistent results.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a system call?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Interface for user programs to request OS services, e.g., file
+          operations.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a thread? User vs Kernel threads?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Thread: Execution unit in process. User threads: Managed by
+          application. Kernel threads: Managed by OS.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Multithreading vs multiprocessing.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Multithreading: Multiple threads in one process, shared memory.
+          Multiprocessing: Multiple processes, isolated memory.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Process Synchronization techniques.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Semaphores, monitors, locks, condition variables.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain paging and segmentation.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Paging: Divide memory into fixed-size pages. Segmentation: Divide into
+          variable-size segments based on logical units.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain virtual memory.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Abstraction of physical memory, uses paging to map virtual to physical
+          addresses.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is thrashing?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Excessive page faults due to insufficient physical memory, degrading
+          performance.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain demand paging.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Pages loaded into memory only when needed, reducing initial load time.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is page fault?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          When a requested page is not in memory, triggering OS to load it.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          LRU, FIFO, Optimal page replacement algorithms.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          LRU: Replace least recently used page. FIFO: Replace oldest page.
+          Optimal: Replace page not used for longest time (ideal).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain memory hierarchy.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Registers, cache, RAM, disk; faster, smaller, costlier at top.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between RAM and cache.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          RAM: Main memory, larger, slower. Cache: Smaller, faster, closer to
+          CPU.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is fragmentation? Internal vs External?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Fragmentation: Wasted memory. Internal: Within allocated block.
+          External: Between allocated blocks.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a file system?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Organizes and manages data storage on disk, e.g., NTFS, FAT32.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain inode.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Data structure storing file metadata (size, permissions), except name
+          and data.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain different file allocation methods.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Contiguous: Single block. Linked: Chained blocks. Indexed: Index block
+          with pointers.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Disk scheduling algorithms (SSTF, SCAN, C-SCAN).<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          SSTF: Shortest seek time first. SCAN: Move head to end, reverse.
+          C-SCAN: Circular, one direction.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain booting process of OS.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Power-on, BIOS/UEFI, bootloader, kernel load, init process, user
+          space.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a shell?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Command-line interface to interact with OS, e.g., Bash, Zsh.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is system bootloader?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Program loading OS kernel into memory, e.g., GRUB.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Monolithic vs Microkernel.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Monolithic: All services in kernel, fast but large. Microkernel:
+          Minimal kernel, services in user space, modular but slower.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is an interrupt?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Signal to CPU for immediate action, e.g., hardware events, software
+          requests.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Kernel mode vs user mode.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Kernel mode: Full hardware access. User mode: Restricted access, safe
+          execution.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Process vs program.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Program: Static code. Process: Running instance of program with state.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          IPC (Inter Process Communication) mechanisms.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Pipes, message queues, semaphores, shared memory, sockets.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Shared memory vs Message passing.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Shared memory: Processes access common memory. Message passing: Data
+          sent/received via messages.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Virtual Memory vs Physical Memory.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Virtual: Abstracted memory for isolation. Physical: Actual
+          RAM/hardware memory.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain swap space.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Disk space used as virtual memory extension when RAM is full.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain the concept of fork().<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          System call creating child process, copying parent’s state.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Zombie and orphan process.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Zombie: Terminated, awaiting parent cleanup. Orphan: Parent
+          terminated, adopted by init.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is time-sharing system?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Multiple users/processes share CPU time via scheduling.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Realtime Operating System.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          OS with guaranteed response times for time-critical tasks.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is CPU burst and I/O burst?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          CPU burst: Time process uses CPU. I/O burst: Time waiting for I/O.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is I/O bound and CPU bound process?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          I/O bound: Spends more time on I/O. CPU bound: Spends more time
+          computing.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain different types of operating systems.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Batch, time-sharing, distributed, real-time, embedded, mobile.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain process control block (PCB).<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Data structure storing process info: PID, state, registers, memory
+          info.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain multitasking, multiprogramming, and multiprocessing.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Multitasking: Multiple tasks appear concurrent. Multiprogramming:
+          Multiple programs in memory. Multiprocessing: Multiple
+          CPUs/processors.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is system throughput?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">Number of processes completed per unit time.</div>
+      </div>
+    </div>
+
+    <!-- Computer Networks -->
+    <div class="category">
+      <h2>Computer Networks</h2>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a network? Types of networks (LAN, WAN, MAN)?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Network: Connected devices for communication. LAN: Local (e.g.,
+          office). WAN: Wide (e.g., internet). MAN: Metropolitan (e.g., city).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is OSI Model? Layers and functions?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          7 layers: Physical (bits), Data Link (frames), Network (packets),
+          Transport (segments), Session, Presentation, Application (user data).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is TCP/IP model?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          4 layers: Link, Internet (IP), Transport (TCP/UDP), Application (HTTP,
+          FTP).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between TCP and UDP?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          TCP: Connection-oriented, reliable, ordered. UDP: Connectionless,
+          faster, no reliability.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is IP address?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Unique identifier for device on network, e.g., 192.168.1.1 (IPv4).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is MAC address?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Unique hardware identifier for network interface, e.g.,
+          00:1A:2B:3C:4D:5E.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is DNS?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Domain Name System: Resolves domain names to IP addresses.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is DHCP?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Dynamic Host Configuration Protocol: Assigns IP addresses dynamically.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between IPv4 and IPv6?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          IPv4: 32-bit, 4.3B addresses. IPv6: 128-bit, larger address space,
+          simplified header.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is subnetting?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Dividing network into smaller subnetworks for efficient IP allocation.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain HTTP, HTTPS.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          HTTP: Web data transfer protocol. HTTPS: HTTP with SSL/TLS encryption.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is ARP?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Address Resolution Protocol: Maps IP to MAC address.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is the function of routers and switches?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Router: Forwards packets between networks. Switch: Connects devices
+          within a network.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain the working of a firewall.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Filters network traffic based on rules to allow/block packets.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is NAT?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Network Address Translation: Maps private IPs to public IPs for
+          internet access.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a socket?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Endpoint for communication, combining IP and port.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is port number?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Identifies specific process/service on a device, e.g., 80 for HTTP.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is SSL/TLS?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Protocols for secure communication via encryption, authentication.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain flow control and error control.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Flow control: Manages data rate (e.g., sliding window). Error control:
+          Detects/corrects errors (e.g., checksums).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is congestion control?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Manages network traffic to prevent overload, e.g., TCP congestion
+          window.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is bandwidth?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Maximum data transfer rate of a network, measured in bps.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is latency?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Time taken for data to travel from source to destination.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain data encapsulation.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Wrapping data with headers/trailers at each OSI layer for
+          transmission.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain routing algorithms.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Determine optimal paths: Distance vector (e.g., RIP), Link-state
+          (e.g., OSPF).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is CSMA/CD and CSMA/CA?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          CSMA/CD: Carrier Sense Multiple Access/Collision Detection (Ethernet).
+          CSMA/CA: Collision Avoidance (WiFi).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain three-way handshake in TCP.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          SYN, SYN-ACK, ACK to establish reliable connection.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is the function of transport layer?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          End-to-end communication, reliability, flow/error control (TCP/UDP).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is packet switching vs circuit switching?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Packet: Data split into packets, dynamic paths. Circuit: Dedicated
+          path, e.g., telephone.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is FTP?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          File Transfer Protocol: Transfers files over network.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is SMTP?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">Simple Mail Transfer Protocol: Sends emails.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is POP3 and IMAP?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          POP3: Downloads emails, removes from server. IMAP: Syncs emails, keeps
+          on server.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is VPN?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Virtual Private Network: Secure, encrypted connection over public
+          network.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain ping and traceroute.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Ping: Tests reachability, measures latency (ICMP). Traceroute: Shows
+          path packets take.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is load balancing?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Distributes network traffic across servers for efficiency,
+          reliability.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain QoS (Quality of Service).<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Manages network resources to prioritize traffic, ensure performance.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a proxy server?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Intermediary between client and server, handles requests for
+          caching/security.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is network security?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Protecting network from unauthorized access, attacks, using firewalls,
+          encryption.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain symmetric and asymmetric encryption.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Symmetric: Same key for encryption/decryption (e.g., AES). Asymmetric:
+          Public/private keys (e.g., RSA).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is public key infrastructure?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Framework for managing digital certificates, public key encryption.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is firewall vs antivirus?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Firewall: Blocks unauthorized network traffic. Antivirus:
+          Detects/removes malware.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between hub, switch, and router.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Hub: Broadcasts to all ports. Switch: Forwards to specific device.
+          Router: Routes between networks.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain wireless protocols (WiFi, Bluetooth).<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          WiFi: High-speed, longer range (802.11). Bluetooth: Short-range,
+          low-power device pairing.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is DNS spoofing?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Faking DNS responses to redirect traffic to malicious sites.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is network topology?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Arrangement of network devices, e.g., star, bus, ring.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a gateway?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Device connecting different networks, protocol translation.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain PPP protocol.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Point-to-Point Protocol: Establishes direct network connections, used
+          in VPNs.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is ICMP?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Internet Control Message Protocol: Error reporting, diagnostics (e.g.,
+          ping).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are TCP/IP ports commonly used (like 80, 443)?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          80: HTTP, 443: HTTPS, 21: FTP, 25: SMTP, 53: DNS.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain multicast, broadcast, unicast.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Unicast: One-to-one. Multicast: One-to-group. Broadcast: One-to-all.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is MAN-IN-THE-MIDDLE attack?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Attacker intercepts communication between two parties,
+          eavesdrops/alters data.
+        </div>
+      </div>
+    </div>
+
+    <!-- DBMS -->
+    <div class="category">
+      <h2>Database Management Systems</h2>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is DBMS? Difference between DBMS and RDBMS?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          DBMS: Software for managing databases. RDBMS: DBMS with relational
+          model, tables, and SQL support.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are the types of DBMS?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Hierarchical, Network, Relational, Object-oriented, NoSQL.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are the properties of a relational model?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Tables with unique rows, primary keys, relationships via foreign keys.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is SQL? Types of SQL commands.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          SQL: Query language for databases. Types: DDL (CREATE), DML (INSERT),
+          DCL (GRANT), TCL (COMMIT).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between DDL and DML.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          DDL: Defines structure (e.g., CREATE, ALTER). DML: Manipulates data
+          (e.g., INSERT, UPDATE).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a primary key, foreign key, unique key?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Primary: Uniquely identifies rows. Foreign: Links tables. Unique:
+          Ensures unique values, allows null.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are constraints?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Rules on data: NOT NULL, UNIQUE, PRIMARY KEY, FOREIGN KEY, CHECK.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is normalization? Types?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Organizes data to eliminate redundancy. Types: 1NF, 2NF, 3NF, BCNF.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          1NF, 2NF, 3NF, BCNF – explain with examples.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          1NF: Atomic values, no repeating groups. 2NF: 1NF + no partial
+          dependency. 3NF: 2NF + no transitive dependency. BCNF: 3NF + all
+          determinants are candidate keys.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is denormalization?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Adding redundancy for performance, reversing normalization.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is ACID property?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Atomicity, Consistency, Isolation, Durability for reliable
+          transactions.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a transaction?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Sequence of operations executed as a single unit.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a trigger?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Procedure automatically executed on specific database events.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are stored procedures?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Precompiled SQL code stored in database, reusable.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is indexing?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Data structure to improve query performance, e.g., B-tree.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a view?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Virtual table based on query result, simplifies access.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between view and table?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Table: Stores data physically. View: Virtual, based on query, no data
+          storage.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is join? Types of joins?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Combines rows from tables. Types: Inner, Left, Right, Full, Cross.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between inner join and outer join?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Inner: Matching rows only. Outer: Includes non-matching rows (Left,
+          Right, Full).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is cross join?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Cartesian product of two tables, combines all rows.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a subquery?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Query nested inside another query, returns data for main query.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a correlated subquery?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Subquery referencing outer query, executed repeatedly.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is group by and having clause?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          GROUP BY: Groups rows with same values. HAVING: Filters grouped
+          results.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is aggregate function?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Functions like SUM, COUNT, AVG, MIN, MAX on grouped data.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is schema?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Database structure defining tables, constraints, relationships.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a candidate key?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Minimal set of attributes uniquely identifying a row.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a composite key?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Key with multiple attributes to ensure uniqueness.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is SQL injection?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Attack injecting malicious SQL code to manipulate database.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are transactions in SQL?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Sequence of operations ensuring ACID properties.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is commit and rollback?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Commit: Saves transaction changes. Rollback: Undoes changes.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is deadlock in DBMS?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Two or more transactions wait for each other’s locks indefinitely.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is lock? Types of lock?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Mechanism to control concurrent access. Types: Shared, Exclusive.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is concurrency control?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Manages simultaneous transactions to ensure consistency.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is 2-phase locking?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Growing phase (acquire locks), Shrinking phase (release locks).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is shadow paging?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Copy of database pages for recovery, no undo/redo logs.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are anomalies in DBMS?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Issues due to poor normalization: Insertion, Deletion, Update
+          anomalies.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is E-R diagram?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Entity-Relationship diagram: Models entities, attributes,
+          relationships.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is entity and attribute?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Entity: Object in database (e.g., Student). Attribute: Property (e.g.,
+          Name).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is cardinality in ER model?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Number of instances in a relationship: one-to-one, one-to-many,
+          many-to-many.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a surrogate key?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Artificial key for unique identification, not derived from data.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between clustered and non-clustered index.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Clustered: Determines physical order of data (one per table).
+          Non-clustered: Separate structure, pointers to data.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is NoSQL?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Non-relational databases, flexible schema, e.g., MongoDB, Cassandra.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between MongoDB and SQL.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          MongoDB: NoSQL, document-based, flexible. SQL: Relational,
+          table-based, structured.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is CAP theorem?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Distributed systems choose two: Consistency, Availability, Partition
+          tolerance.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain BASE vs ACID.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          BASE: Basically Available, Soft state, Eventual consistency (NoSQL).
+          ACID: Atomicity, Consistency, Isolation, Durability (RDBMS).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is replication?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Copying data across servers for redundancy, availability.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between horizontal and vertical partitioning.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Horizontal: Split rows across tables. Vertical: Split columns across
+          tables.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain OLTP vs OLAP.<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          OLTP: Transaction processing, fast queries. OLAP: Analytical
+          processing, complex queries.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is data warehouse?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Centralized storage for analytical data, optimized for reporting.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between delete, truncate and drop.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          DELETE: Removes specific rows. TRUNCATE: Removes all rows, resets
+          table. DROP: Deletes entire table.
+        </div>
+      </div>
+    </div>
+
+    <!-- OOP (Java/C++) -->
+    <div class="category">
+      <h2>Object-Oriented Programming (Java/C++)</h2>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is Object-Oriented Programming?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Programming paradigm using objects, classes; focuses on data and
+          behavior encapsulation.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What are the four pillars of OOP?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Encapsulation, Inheritance, Polymorphism, Abstraction.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Explain inheritance with example.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Class inherits properties/methods from parent. E.g., Dog extends
+          Animal, inherits eat().
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is encapsulation?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Bundling data and methods, restricting access via getters/setters.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is polymorphism?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Objects take multiple forms: method overriding (runtime), overloading
+          (compile-time).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is abstraction?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Hiding complex details, showing only essentials via abstract
+          classes/interfaces.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between overloading and overriding.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Overloading: Same method name, different parameters (compile-time).
+          Overriding: Same method signature in subclass (runtime).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is constructor?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Special method to initialize objects, called during instantiation.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Types of constructors?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Default: No parameters. Parameterized: With parameters. Copy: Copies
+          another object.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is destructor? Is it used in Java?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Destructor: Deallocates memory in C++. Java: No destructors, uses
+          garbage collection.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is 'this' keyword?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Refers to current object, used to access instance variables/methods.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is 'super' keyword?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Refers to parent class, used to call parent methods/constructor.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is static keyword?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Belongs to class, not instance; shared across objects.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is final keyword?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Prevents modification: class (no inheritance), method (no overriding),
+          variable (constant).
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between abstract class and interface.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Abstract class: Can have implementation, single inheritance.
+          Interface: Only declarations, multiple inheritance.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Can interface have constructor?<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">No, interfaces cannot have constructors.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is method hiding?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Static method in subclass hides parent’s static method with same
+          signature.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between class and object.<button class="toggle-btn">
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Class: Blueprint with properties/methods. Object: Instance of class.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is the difference between heap and stack memory?<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Heap: Dynamic memory for objects, garbage collected. Stack: Static
+          memory for local variables, method calls.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is garbage collection?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Automatic memory reclamation of unused objects in Java.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is an anonymous class?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Class without name, defined and instantiated inline, often for
+          interfaces.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is a lambda expression?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Concise way to represent functional interface methods in Java.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          Difference between shallow copy and deep copy.<button
+            class="toggle-btn"
+          >
+            Show
+          </button>
+        </div>
+        <div class="answer">
+          Shallow: Copies references, not objects. Deep: Copies entire object
+          graph.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">
+          What is instanceof operator?<button class="toggle-btn">Show</button>
+        </div>
+        <div class="answer">
+          Checks if object is instance of a class/interface.
+        </div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is type casting?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Type casting converts an object to another type. For example, converting a double to an int in Java: <code>double d = 5.7; int i = (int)d;</code> loses the decimal part. It’s used to make objects compatible with required types.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is access specifier? Types?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Access specifiers control access to class members. Types: public (accessible everywhere), private (class-only), protected (class and subclasses), default (package-only, if unspecified). Example: <code>private int x;</code> restricts x to its class.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is exception handling? try-catch-finally.<button class="toggle-btn">Show</button></div>
+        <div class="answer">Exception handling manages errors in code. Try block runs risky code, catch handles errors, finally runs always. Example: <code>try { int a = 5/0; } catch (ArithmeticException e) { System.out.println("Error"); } finally { System.out.println("Done"); }</code>.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is checked vs unchecked exception?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Checked exceptions (e.g., IOException) must be handled or declared, checked at compile-time. Unchecked (e.g., NullPointerException) are runtime errors, not enforced. Example: <code>FileInputStream f = new FileInputStream("file.txt");</code> needs try-catch for IOException.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is multithreading?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Multithreading runs multiple threads in a program for parallel tasks. Example: In Java, <code>Thread t = new Thread(() -> System.out.println("Running"));</code> creates a thread. It improves performance in tasks like downloading files.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is synchronization?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Synchronization ensures only one thread accesses shared resources at a time. Example: In Java, <code>synchronized void increment() { count++; }</code> prevents concurrent modification of count, avoiding data corruption.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is volatile keyword?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Volatile ensures a variable’s value is always read from main memory, not cache. Example: <code>volatile boolean flag = true;</code> ensures threads see the latest flag value, useful in multithreading.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">Explain singleton design pattern.<button class="toggle-btn">Show</button></div>
+        <div class="answer">Singleton ensures one instance of a class exists. Example: <code>class Singleton { private static Singleton instance; private Singleton() {} public static Singleton getInstance() { if (instance == null) instance = new Singleton(); return instance; } }</code> ensures single object creation.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is Java Collections Framework?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Java Collections Framework provides data structures like lists, sets, maps. Example: <code>List<String> list = new ArrayList<>();</code> creates a dynamic list. It simplifies data storage and manipulation.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">Difference between ArrayList and LinkedList.<button class="toggle-btn">Show</button></div>
+        <div class="answer">ArrayList uses a dynamic array, fast for random access (O(1)), slow for insertions (O(n)). LinkedList uses nodes, fast for insertions/deletions (O(1)), slow for access (O(n)). Example: <code>ArrayList<String> al = new ArrayList<>();</code> vs <code>LinkedList<String> ll = new LinkedList<>();</code>.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is HashMap? How does it work?<button class="toggle-btn">Show</button></div>
+        <div class="answer">HashMap stores key-value pairs using a hash table. Keys are hashed to determine storage location. Example: <code>HashMap<String, Integer> map = new HashMap<>(); map.put("age", 25);</code> stores data with fast retrieval (O(1) average).</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">HashSet vs TreeSet?<button class="toggle-btn">Show</button></div>
+        <div class="answer">HashSet uses a hash table, unordered, faster (O(1)). TreeSet uses a red-black tree, sorted, slower (O(log n)). Example: <code>HashSet<String> hs = new HashSet<>();</code> vs <code>TreeSet<String> ts = new TreeSet<>();</code>.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is Comparable vs Comparator?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Comparable defines natural ordering in a class (compareTo). Comparator defines custom ordering externally. Example: <code>class Student implements Comparable<Student> {}</code> vs <code>Comparator<Student> comp = (a, b) -> a.name.compareTo(b.name);</code>.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">Difference between String, StringBuilder, StringBuffer.<button class="toggle-btn">Show</button></div>
+        <div class="answer">String: Immutable, fixed content. StringBuilder: Mutable, not thread-safe, faster. StringBuffer: Mutable, thread-safe, slower. Example: <code>String s = "hi"; StringBuilder sb = new StringBuilder("hi").append(" there");</code>.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is immutable class?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Immutable class objects can’t be modified after creation. Example: String in Java. Make fields final, no setters: <code>final class MyClass { private final int x; MyClass(int x) { this.x = x; } }</code>.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is serialization?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Serialization converts objects to a byte stream for storage/transmission. Example: <code>class MyClass implements Serializable {}</code> allows saving to file. Deserialization restores the object.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is package in Java?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Package groups related classes/interfaces for organization. Example: <code>package com.example;</code> defines namespace. It prevents naming conflicts and improves code structure.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is reflection API?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Reflection API inspects/modifies classes, methods at runtime. Example: <code>Class<?> c = Class.forName("java.lang.String");</code> gets class info. Used in frameworks like Spring.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is JVM, JRE, and JDK?<button class="toggle-btn">Show</button></div>
+        <div class="answer">JVM: Runs Java bytecode. JRE: JVM + libraries for running apps. JDK: JRE + tools (compiler) for development. Example: JDK includes javac for compiling code.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">Difference between public, protected, private, default?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Public: Accessible everywhere. Protected: Class, subclasses, package. Private: Class-only. Default: Package-only. Example: <code>protected void method() {}</code> allows subclass access.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">Can we override static methods?<button class="toggle-btn">Show</button></div>
+        <div class="answer">No, static methods can’t be overridden, only hidden. Example: Subclass static method with same name hides parent’s method, not overrides it.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is composition vs inheritance?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Composition: Class contains another object (has-a). Inheritance: Class extends another (is-a). Example: Car has Engine (composition) vs Car extends Vehicle (inheritance).</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">Explain design principles like SOLID.<button class="toggle-btn">Show</button></div>
+        <div class="answer">SOLID: Single Responsibility (one job per class), Open/Closed (extend, don’t modify), Liskov Substitution (subtypes replace parent), Interface Segregation (specific interfaces), Dependency Inversion (depend on abstractions). Example: Class handles only one task.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">Difference between interface and abstract class.<button class="toggle-btn">Show</button></div>
+        <div class="answer">Interface: Only method declarations, multiple inheritance. Abstract class: Can have implementation, single inheritance. Example: <code>interface Flyable { void fly(); }</code> vs <code>abstract class Animal { abstract void eat(); }</code>.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is the diamond problem? How is it resolved?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Diamond problem: Class inherits same method from multiple parents. Java resolves it via interfaces (default methods specify priority or override). Example: <code>class A implements B, C { void method() { B.super.method(); } }</code>.</div>
+      </div>
+      <div class="card">
+        <div class="question" onclick="toggleAnswer(this)">What is method chaining?<button class="toggle-btn">Show</button></div>
+        <div class="answer">Method chaining calls multiple methods in sequence, each returning the object. Example: <code>StringBuilder sb = new StringBuilder().append("hi").append(" there");</code> builds string efficiently.</div>
+      </div>
+    </div>
+    <script>
+      function toggleAnswer(element) {
+        const answerDiv = element.nextElementSibling;
+        const btn = element.querySelector(".toggle-btn");
+
+        answerDiv.classList.toggle("show");
+
+        // Change button text
+        if (answerDiv.classList.contains("show")) {
+          btn.textContent = "Hide";
+        } else {
+          btn.textContent = "Show";
+        }
+      }
+    </script>
+  </body>
+</html>
